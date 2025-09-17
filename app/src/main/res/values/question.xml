@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="question1">Question no.1</string>
+    <string name="question2">Question no.2</string>
+    <string name="question3">Question no.3</string>
+    <string name="question4">Question no.4</string>
+    <string name="question5">Question no.5</string>
+
+    <string name="question1Preview">Question no.1 :-\u0020</string>
+    <string name="question2Preview">Question no.2 :-\u0020</string>
+    <string name="question3Preview">Question no.3 :-\u0020</string>
+    <string name="question4Preview">Question no.4 :-\u0020</string>
+    <string name="question5Preview">Question no.5 :-\u0020</string>
+
+
+    <string name="option1">Option 1</string>
+    <string name="option2">Option 2</string>
+    <string name="option3">Option 3</string>
+    <string name="option4">Option 4</string>
+
+    <string name="option1Preview">Option 1 :-\u0020</string>
+    <string name="option2Preview">Option 2 :-\u0020</string>
+    <string name="option3Preview">Option 3 :-\u0020</string>
+    <string name="option4Preview">Option 4 :-\u0020</string>
+
+    <string name="correctAnswer">Correct Answer :-</string>
+
+    <string name="a">a</string>
+    <string name="b">b</string>
+    <string name="c">c</string>
+    <string name="d">d</string>
+
+    <string name="selectAnswer">Select Answer:- </string>
+    <string name="selectCorrectAnswer">Select Correct Answer:- </string>
+
+    <string name="startQuiz">Start Quiz</string>
+
+    <string-array name="answerOptions">
+        <item>Option 1</item>
+        <item>Option 2</item>
+        <item>Option 3</item>
+        <item>Option 4</item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,3281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/activityLayout"
+    tools:context=".activititesAndFragments.QuizActivity"
+    tools:ignore="ExtraText">
+
+    //appbar
+
+    <FrameLayout style="@style/appbarFrameLayout">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/appbarHeight" />
+
+        <TextView
+            style="@style/appbarTextView"
+            android:text="@string/quiz" />
+
+    </FrameLayout>
+
+    <androidx.core.widget.NestedScrollView style="@style/scrollview">
+
+        <LinearLayout style="@style/linearLayoutVertical12dpMargin">
+
+            //Quiz Details Form
+
+            <LinearLayout
+                android:id="@+id/QuizDetailsForm"
+                style="@style/linearLayoutVertical"
+                android:visibility="visible">
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/enterDetails" />
+
+                <LinearLayout style="@style/linearLayoutVertical">
+
+                    <LinearLayout
+                        style="@style/linearLayoutVertical"
+                        android:visibility="visible">I
+
+                        //ImageView
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/selected_title_image"
+                            style="@style/displayImageView" />
+
+                        //Title of the quiz
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/title_quiz"
+                            style="@style/textInputField">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/title_quiz_et"
+                                style="@style/textInputFieldEdittext"
+                                android:hint="@string/Title_quiz"
+                                android:inputType="textPersonName" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        //Name of the quiz
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/Name_quiz"
+                            style="@style/textInputField">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/name_quiz_et"
+                                style="@style/textInputFieldEdittext"
+                                android:hint="@string/name_company"
+                                android:inputType="textPersonName" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        //short description
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/s_Description"
+                            style="@style/textInputField"
+                            app:counterEnabled="true"
+                            app:counterMaxLength="120">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/s_Description_quiz_et"
+                                style="@style/textInputFieldEdittext"
+                                android:hint="@string/short_description_product"
+                                android:inputType="textMultiLine"
+                                android:maxLength="120" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        //description
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/Description"
+                            style="@style/textInputField">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/description_quiz_et"
+                                style="@style/textInputFieldEdittext"
+                                android:hint="@string/description_product"
+                                android:inputType="textMultiLine" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        //Contact no.
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/contact_quiz"
+                            style="@style/textInputField"
+                            android:visibility="visible">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/contact_no_quiz_et"
+                                style="@style/textInputFieldEdittext"
+                                android:hint="@string/contact_optional"
+                                android:inputType="number" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        //Address
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/Address_quiz"
+                            style="@style/textInputField">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/Address_quiz_et"
+                                style="@style/textInputFieldEdittext"
+                                android:hint="@string/address_optional"
+                                android:inputType="text" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+
+                        //Product types Switch
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="3"
+                                android:text="@string/showURLs" />
+
+                            <androidx.appcompat.widget.SwitchCompat
+                                android:id="@+id/showURLs"
+                                style="@style/switchLayout"
+                                android:layout_width="0dp"
+                                android:layout_weight="1" />
+
+                        </LinearLayout>
+
+                        //URLs
+
+                        <LinearLayout
+                            android:id="@+id/URLsLayout"
+                            style="@style/linearLayoutVertical"
+                            android:visibility="gone">
+
+                            <TextView
+                                style="@style/warningTextView"
+                                android:text="@string/enterUrlWithHTTP" />
+
+                            // web url
+
+                            <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/URLWebsite"
+                                    style="@style/textInputFieldEdittext"
+                                    android:hint="@string/webURL"
+                                    android:inputType="textUri" />
+                            </com.google.android.material.textfield.TextInputLayout>
+                            // play store url
+
+                            <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/URLPlayStore"
+                                    style="@style/textInputFieldEdittext"
+                                    android:hint="@string/psURL"
+                                    android:inputType="textUri" />
+                            </com.google.android.material.textfield.TextInputLayout>
+                            // app store url
+
+                            <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/URLAppStore"
+                                    style="@style/textInputFieldEdittext"
+                                    android:hint="@string/asURL"
+                                    android:inputType="textUri" />
+                            </com.google.android.material.textfield.TextInputLayout>
+                            // other url
+
+                            <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/URLOther"
+                                    style="@style/textInputFieldEdittext"
+                                    android:hint="@string/otherURL"
+                                    android:inputType="textUri" />
+                            </com.google.android.material.textfield.TextInputLayout>
+
+                        </LinearLayout>
+
+                        //Next button to select images and product types
+
+                        <Button
+                            android:id="@+id/quizDetailsNextButton"
+                            style="@style/ButtonWithBackground"
+                            android:text="@string/next" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            // Select Images and Product Types
+
+            <LinearLayout
+                android:id="@+id/selectImagesAndProductTypes"
+                style="@style/linearLayoutVertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/selectProductTypesAndImages" />
+
+
+                <LinearLayout
+                    style="@style/linearLayoutVertical"
+                    tools:ignore="ExtraText">
+                    //Product types Switch
+
+                    <LinearLayout style="@style/linearLayoutHorizontal">
+
+                        <TextView
+                            style="@style/subHeadingTextView"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="3"
+                            android:text="@string/show_product_type" />
+
+                        <androidx.appcompat.widget.SwitchCompat
+                            android:id="@+id/showProductTypesSwitch"
+                            style="@style/switchLayout"
+                            android:layout_width="0dp"
+                            android:layout_weight="1" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/ProductTypesLayout"
+                        style="@style/linearLayoutVertical"
+                        android:visibility="gone">
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/productTypesCheckboxRecyclerView"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content" />
+
+                        <Button
+                            android:id="@+id/quizProductTypesShowBtn"
+                            style="@style/ButtonTransparent"
+                            android:text="@string/addProductTypes"
+                            android:visibility="visible" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/quizSelectProductTypesWarning"
+                        style="@style/linearLayoutHorizontal"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center"
+                        android:visibility="gone">
+
+                        <ImageView style="@style/warningImageView" />
+
+                        <TextView
+                            style="@style/warningTextView"
+                            android:text="@string/productTypes_warning" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/quizProductTypesNotSelectedWarning"
+                        style="@style/linearLayoutHorizontal"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center"
+                        android:visibility="gone">
+
+                        <ImageView style="@style/warningImageView" />
+
+                        <TextView
+                            style="@style/warningTextView"
+                            android:text="@string/productTypesNotSelected_warning" />
+
+                    </LinearLayout>
+
+
+                    <TextView
+                        android:id="@+id/productTypesHeading"
+                        style="@style/subHeadingTextView"
+                        android:text="@string/selectedProductTypes" />
+
+                    <TextView
+                        android:id="@+id/productTypesShow"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/noOfImageToUpload"
+                    style="@style/linearLayoutHorizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:text="@string/noOfImages" />
+
+                    <Spinner
+                        android:id="@+id/noOfImagesSpinner"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp" />
+
+                </LinearLayout>
+
+                // Images View
+
+                <LinearLayout
+                    android:id="@+id/imagesView"
+                    style="@style/linearLayoutVertical"
+                    android:visibility="gone">
+
+                    //select Image 1
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/selected_image_1"
+                        style="@style/descriptionImageView" />
+
+                    //select Image 2
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/selected_image_2"
+                        style="@style/descriptionImageView" />
+
+                    //select Image 3
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/selected_image_3"
+                        style="@style/descriptionImageView" />
+
+                    //select Image 4
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/selected_image_4"
+                        style="@style/descriptionImageView" />
+
+                    //select Image 5
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/selected_image_5"
+                        style="@style/descriptionImageView" />
+
+                    //select Image 6
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/selected_image_6"
+                        style="@style/descriptionImageView" />
+
+                    //select Image 7
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/selected_image_7"
+                        style="@style/descriptionImageView" />
+
+                    //select Image 8
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/selected_image_8"
+                        style="@style/descriptionImageView" />
+
+                    //select Image 9
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/selected_image_9"
+                        style="@style/descriptionImageView" />
+
+                    //select Image 10
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/selected_image_10"
+                        style="@style/descriptionImageView" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    style="@style/linearLayoutHorizontal"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center">
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/selectProductTypesAndImagesPreviousButton"
+                            style="@style/ButtonTransparent"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/previous" />
+
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/selectProductTypesAndImagesNextButton"
+                            style="@style/ButtonWithBackground"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/next" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            //Targeted Audience
+
+            <LinearLayout
+                android:id="@+id/targetedAudience"
+                style="@style/linearLayoutVertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/targetedAudience" />
+
+                <LinearLayout
+                    style="@style/linearLayoutVertical"
+                    tools:ignore="ExtraText">
+
+
+                    //Targeted Age
+
+                    <TextView
+                        style="@style/headingTextView"
+                        android:text="@string/targeted_age" />
+
+                    <LinearLayout style="@style/linearLayoutHorizontal">
+
+                        //Targeted Min Age
+
+                        <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:text="@string/min" />
+
+                            <Spinner
+                                android:id="@+id/target_min_age"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content" />
+
+                        </LinearLayout>
+
+                        //Targeted Max Age
+
+                        <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:text="@string/max" />
+
+                            <Spinner
+                                android:id="@+id/target_max_age"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/age_warning"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:visibility="visible">
+
+                        <ImageView style="@style/warningImageView" />
+
+                        <TextView
+                            style="@style/warningTextView"
+                            android:text="@string/age_warning" />
+
+                    </LinearLayout>
+
+                    //Targeted Area tv
+
+                    <TextView
+                        style="@style/headingTextView"
+                        android:text="@string/target_area" />
+
+                    <TextView
+                        style="@style/subHeadingTextView"
+                        android:text="@string/regionType" />
+
+                    <Spinner
+                        android:id="@+id/quizRegionTypeSpinner"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                    <LinearLayout
+                        android:id="@+id/regionType_warning"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:visibility="gone">
+
+                        <ImageView style="@style/warningImageView" />
+
+                        <TextView
+                            style="@style/warningTextView"
+                            android:text="@string/regionType_warning" />
+
+                    </LinearLayout>
+
+                    //Targeted Area selector
+
+                    <LinearLayout
+                        android:id="@+id/quizSelectStateAndDistricts"
+                        style="@style/linearLayoutHorizontal"
+                        android:baselineAligned="false">
+
+                        //Targeted Area State
+
+                        <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_marginTop="@dimen/spinnerTextViewMarginTop"
+                                android:text="@string/state" />
+
+                            <Spinner
+                                android:id="@+id/states_spinner_quiz_location"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content" />
+
+                        </LinearLayout>
+
+                        //Targeted Area District
+
+                        <LinearLayout
+                            android:id="@+id/quiz_district_location_ll"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:visibility="visible">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_marginTop="@dimen/spinnerTextViewMarginTop"
+                                android:text="@string/district" />
+
+                            <Spinner
+                                android:id="@+id/districts_spinner_quiz_location"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    //State Warning
+
+                    <LinearLayout
+                        android:id="@+id/state_warning"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:visibility="gone">
+
+                        <ImageView style="@style/warningImageView" />
+
+                        <TextView
+                            style="@style/warningTextView"
+                            android:text="@string/state_warning" />
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/quizRegionsCheckboxRecyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <LinearLayout style="@style/linearLayoutHorizontal">
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/quizClearTextBtn"
+                            style="@style/ButtonTransparent"
+                            android:text="@string/clear" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/quizDoneSelectedRegionsBtnLayout"
+                        style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/quizDoneSelectedRegionsBtn"
+                            style="@style/ButtonTransparent"
+                            android:text="@string/done" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/quizAddSelectedRegionsBtnLayout"
+                        style="@style/linearLayoutVerticalDivider"
+                        android:visibility="gone">
+
+                        <Button
+                            android:id="@+id/quizAddSelectedRegionsBtn"
+                            style="@style/ButtonTransparent"
+                            android:text="@string/addRegions" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/quizShowSelectedRegions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <LinearLayout
+                    style="@style/linearLayoutHorizontal"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center">
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/targetedAudiencePreviousButton"
+                            style="@style/ButtonTransparent"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/previous" />
+
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/targetedAudienceNextButton"
+                            style="@style/ButtonWithBackground"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/next" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            //Quiz Question 1
+
+            <LinearLayout
+                android:id="@+id/question1Layout"
+                style="@style/linearLayoutVertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/question1" />
+
+
+                <LinearLayout
+                    android:id="@+id/checkOldAnswerQuestion1Warning"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:visibility="gone">
+
+                    <ImageView style="@style/warningImageView" />
+
+                    <TextView
+                        style="@style/warningTextView"
+                        android:text="@string/checkCorrectAnswers" />
+
+                </LinearLayout>
+
+                //question 1 and answer options
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question1Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/question1"
+                        android:inputType="textMultiLine" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question1option1Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option1"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question1option2Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option2"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question1option3Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option3"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question1option4Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option4"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                // option selector question 1
+
+                <LinearLayout
+                    style="@style/linearLayoutHorizontal"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/selectCorrectAnswer" />
+
+                    <Spinner
+                        android:id="@+id/question1AnswerSpinner"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+
+                //Preview Button of question 1
+
+                <TextView
+                    android:id="@+id/question1PreviewButton"
+                    style="@style/headingTextView"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center"
+                    android:text="@string/preview" />
+
+                //Preview question 1
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/question1PreviewCardView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        style="@style/linearLayoutVertical"
+                        android:layout_margin="@dimen/marginVerticalDivider">
+                        //question
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/question1Preview" />
+
+                            <TextView
+                                android:id="@+id/question1Preview"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:padding="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 1
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option1Preview" />
+
+                            <TextView
+                                android:id="@+id/question1Option1Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 2
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option2Preview" />
+
+                            <TextView
+                                android:id="@+id/question1Option2Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 3
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option3Preview" />
+
+                            <TextView
+                                android:id="@+id/question1Option3Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option4Preview" />
+
+                            <TextView
+                                android:id="@+id/question1Option4Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+
+                        //answer 1
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/correctAnswer" />
+
+                            <TextView
+                                android:id="@+id/answer1Preview"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                //Other buttons question 1
+
+                <LinearLayout
+                    style="@style/linearLayoutHorizontal"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center">
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/question1PreviousButton"
+                            style="@style/ButtonTransparent"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/previous" />
+
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/question1NextButton"
+                            style="@style/ButtonWithBackground"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/next" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            //Quiz Question 2
+
+            <LinearLayout
+                android:id="@+id/question2Layout"
+                style="@style/linearLayoutVertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/question2" />
+
+
+                <LinearLayout
+                    android:id="@+id/checkOldAnswerQuestion2Warning"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:visibility="gone">
+
+                    <ImageView style="@style/warningImageView" />
+
+                    <TextView
+                        style="@style/warningTextView"
+                        android:text="@string/checkCorrectAnswers" />
+                </LinearLayout>
+
+                //question 1 and answer options
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question2Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/question2"
+                        android:inputType="textMultiLine" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question2option1Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option1"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question2option2Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option2"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question2option3Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option3"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question2option4Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option4"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                // option selector question 1
+
+                <LinearLayout
+                    style="@style/linearLayoutHorizontal"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/selectCorrectAnswer" />
+
+                    <Spinner
+                        android:id="@+id/question2AnswerSpinner"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+
+                //Preview Button of question 1
+
+                <TextView
+                    android:id="@+id/question2PreviewButton"
+                    style="@style/headingTextView"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center"
+                    android:text="@string/preview" />
+
+                //Preview question 1
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/question2PreviewCardView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        style="@style/linearLayoutVertical"
+                        android:layout_margin="@dimen/marginVerticalDivider">
+                        //question
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/question2Preview" />
+
+                            <TextView
+                                android:id="@+id/question2Preview"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 1
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option1Preview" />
+
+                            <TextView
+                                android:id="@+id/question2Option1Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 2
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option2Preview" />
+
+                            <TextView
+                                android:id="@+id/question2Option2Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 3
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option3Preview" />
+
+                            <TextView
+                                android:id="@+id/question2Option3Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option4Preview" />
+
+                            <TextView
+                                android:id="@+id/question2Option4Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/correctAnswer" />
+
+                            <TextView
+                                android:id="@+id/answer2Preview"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                //Other buttons question 1
+
+                <LinearLayout
+                    style="@style/linearLayoutHorizontal"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center">
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/question2PreviousButton"
+                            style="@style/ButtonTransparent"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/previous" />
+
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/question2NextButton"
+                            style="@style/ButtonWithBackground"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/next" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            //Quiz Question 3
+
+            <LinearLayout
+                android:id="@+id/question3Layout"
+                style="@style/linearLayoutVertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/question3" />
+
+
+                <LinearLayout
+                    android:id="@+id/checkOldAnswerQuestion3Warning"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:visibility="gone">
+
+                    <ImageView style="@style/warningImageView" />
+
+                    <TextView
+                        style="@style/warningTextView"
+                        android:text="@string/checkCorrectAnswers" />
+                </LinearLayout>
+
+                //question 1 and answer options
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question3Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/question3"
+                        android:inputType="textMultiLine" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question3option1Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option1"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question3option2Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option2"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question3option3Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option3"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question3option4Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option4"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                // option selector question 1
+
+                <LinearLayout
+                    style="@style/linearLayoutHorizontal"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/selectCorrectAnswer" />
+
+                    <Spinner
+                        android:id="@+id/question3AnswerSpinner"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+
+                //Preview Button of question 1
+
+                <TextView
+                    android:id="@+id/question3PreviewButton"
+                    style="@style/headingTextView"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center"
+                    android:text="@string/preview" />
+
+                //Preview question 1
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/question3PreviewCardView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        style="@style/linearLayoutVertical"
+                        android:layout_margin="@dimen/marginVerticalDivider">
+                        //question
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/question3Preview" />
+
+                            <TextView
+                                android:id="@+id/question3Preview"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 1
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option1Preview" />
+
+                            <TextView
+                                android:id="@+id/question3Option1Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 2
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option2Preview" />
+
+                            <TextView
+                                android:id="@+id/question3Option2Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 3
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option3Preview" />
+
+                            <TextView
+                                android:id="@+id/question3Option3Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option4Preview" />
+
+                            <TextView
+                                android:id="@+id/question3Option4Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/correctAnswer" />
+
+                            <TextView
+                                android:id="@+id/answer3Preview"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                //Other buttons question 1
+
+                <LinearLayout
+                    style="@style/linearLayoutHorizontal"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center">
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/question3PreviousButton"
+                            style="@style/ButtonTransparent"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/previous" />
+
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/question3NextButton"
+                            style="@style/ButtonWithBackground"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/next" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            //Quiz Question 4
+
+            <LinearLayout
+                android:id="@+id/question4Layout"
+                style="@style/linearLayoutVertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/question4" />
+
+
+                <LinearLayout
+                    android:id="@+id/checkOldAnswerQuestion4Warning"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:visibility="gone">
+
+                    <ImageView style="@style/warningImageView" />
+
+                    <TextView
+                        style="@style/warningTextView"
+                        android:text="@string/checkCorrectAnswers" />
+                </LinearLayout>
+
+                //question 1 and answer options
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question4Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/question4"
+                        android:inputType="textMultiLine" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question4option1Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option1"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question4option2Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option2"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question4option3Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option3"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question4option4Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option4"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                // option selector question 1
+
+                <LinearLayout
+                    style="@style/linearLayoutHorizontal"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/selectCorrectAnswer" />
+
+                    <Spinner
+                        android:id="@+id/question4AnswerSpinner"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+
+                //Preview Button of question 1
+
+                <TextView
+                    android:id="@+id/question4PreviewButton"
+                    style="@style/headingTextView"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center"
+                    android:text="@string/preview" />
+
+                //Preview question 4
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/question4PreviewCardView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        style="@style/linearLayoutVertical"
+                        android:layout_margin="@dimen/marginVerticalDivider">
+                        //question
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/question4Preview" />
+
+                            <TextView
+                                android:id="@+id/question4Preview"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 1
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option1Preview" />
+
+                            <TextView
+                                android:id="@+id/question4Option1Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 2
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option2Preview" />
+
+                            <TextView
+                                android:id="@+id/question4Option2Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 3
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option3Preview" />
+
+                            <TextView
+                                android:id="@+id/question4Option3Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option4Preview" />
+
+                            <TextView
+                                android:id="@+id/question4Option4Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/correctAnswer" />
+
+                            <TextView
+                                android:id="@+id/answer4Preview"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                //Other buttons question 1
+
+                <LinearLayout
+                    style="@style/linearLayoutHorizontal"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center">
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/question4PreviousButton"
+                            style="@style/ButtonTransparent"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/previous" />
+
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/question4NextButton"
+                            style="@style/ButtonWithBackground"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/next" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            //Quiz Question 5
+
+            <LinearLayout
+                android:id="@+id/question5Layout"
+                style="@style/linearLayoutVertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/question5" />
+
+
+                <LinearLayout
+                    android:id="@+id/checkOldAnswerQuestion5Warning"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:visibility="gone">
+
+                    <ImageView style="@style/warningImageView" />
+
+                    <TextView
+                        style="@style/warningTextView"
+                        android:text="@string/checkCorrectAnswers" />
+                </LinearLayout>
+
+                //question 1 and answer options
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question5Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/question5"
+                        android:inputType="textMultiLine" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question5option1Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option1"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question5option2Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option2"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question5option3Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option3"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/question5option4Quiz"
+                        style="@style/textInputFieldEdittext"
+                        android:hint="@string/option4"
+                        android:inputType="textMultiLine"
+                        android:textColorHint="@color/red_primary" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                // option selector question 1
+
+                <LinearLayout
+                    style="@style/linearLayoutHorizontal"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/selectCorrectAnswer" />
+
+                    <Spinner
+                        android:id="@+id/question5AnswerSpinner"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+
+                //Preview Button of question 1
+
+                <TextView
+                    android:id="@+id/question5PreviewButton"
+                    style="@style/headingTextView"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center"
+                    android:text="@string/preview" />
+
+                //Preview question 5
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/question5PreviewCardView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        style="@style/linearLayoutVertical"
+                        android:layout_margin="@dimen/marginVerticalDivider">
+                        //question
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/question5Preview" />
+
+                            <TextView
+                                android:id="@+id/question5Preview"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 1
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option1Preview" />
+
+                            <TextView
+                                android:id="@+id/question5Option1Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 2
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option2Preview" />
+
+                            <TextView
+                                android:id="@+id/question5Option2Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 3
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option3Preview" />
+
+                            <TextView
+                                android:id="@+id/question5Option3Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option4Preview" />
+
+                            <TextView
+                                android:id="@+id/question5Option4Preview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/correctAnswer" />
+
+                            <TextView
+                                android:id="@+id/answer5Preview"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                //Other buttons question 5
+
+                <LinearLayout
+                    style="@style/linearLayoutHorizontal"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center">
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/question5PreviousButton"
+                            style="@style/ButtonTransparent"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/previous" />
+
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/question5NextButton"
+                            style="@style/ButtonWithBackground"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/preview" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            //Preview
+
+            <LinearLayout
+                android:id="@+id/quizPreviewLayout"
+                style="@style/linearLayoutVertical"
+                android:visibility="gone">
+
+                <ImageView
+                    android:id="@+id/previewDisplayImage"
+                    style="@style/displayImageView"
+                    android:layout_margin="@dimen/marginVerticalDivider" />
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="?colorPrimaryVariant"
+                    android:clipToPadding="true"
+                    app:cardCornerRadius="15dp">
+
+                    <LinearLayout
+                        style="@style/linearLayoutVertical"
+                        android:layout_margin="@dimen/internalPadding">
+
+                        //Title of the quiz
+
+                        <LinearLayout
+                            style="@style/linearLayoutHorizontal"
+                            android:layout_marginVertical="@dimen/marginVerticalDivider">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/Title_quiz_preview"
+                                android:textSize="@dimen/headingTextSize" />
+
+                            <TextView
+                                android:id="@+id/quizPreviewTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:layout_weight="2"
+                                android:gravity="center_vertical"
+                                android:textSize="@dimen/headingTextSize" />
+                        </LinearLayout>
+
+                        //Name of the company
+
+                        <LinearLayout
+                            style="@style/linearLayoutHorizontal"
+                            android:layout_marginVertical="@dimen/marginVerticalDivider">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/name_company_preview"
+                                android:textSize="@dimen/headingTextSize" />
+
+                            <TextView
+                                android:id="@+id/quizPreviewName"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:layout_weight="2"
+                                android:textSize="@dimen/headingTextSize" />
+
+                        </LinearLayout>
+
+                        //Short Description of the product
+
+                        <LinearLayout
+                            style="@style/linearLayoutHorizontal"
+                            android:layout_marginVertical="@dimen/marginVerticalDivider">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/short_description_product_preview"
+                                android:textSize="@dimen/headingTextSize" />
+
+                            <TextView
+                                android:id="@+id/quizPreviewShortDescription"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2"
+                                android:textSize="@dimen/headingTextSize" />
+
+                        </LinearLayout>
+
+                        //Description of the product
+
+                        <LinearLayout
+                            style="@style/linearLayoutHorizontal"
+                            android:layout_marginVertical="@dimen/marginVerticalDivider">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/description_product_preview"
+                                android:textSize="@dimen/headingTextSize" />
+
+                            <TextView
+                                android:id="@+id/quizPreviewDescription"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:layout_weight="2"
+                                android:textSize="@dimen/headingTextSize" />
+
+                        </LinearLayout>
+
+                        //Contact no. of the company
+
+                        <LinearLayout
+                            style="@style/linearLayoutHorizontal"
+                            android:layout_marginVertical="@dimen/marginVerticalDivider">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/contact_preview"
+                                android:textSize="@dimen/headingTextSize" />
+
+                            <TextView
+                                android:id="@+id/quizPreviewContact"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:layout_weight="2"
+                                android:textSize="@dimen/headingTextSize" />
+
+                        </LinearLayout>
+
+                        //Address
+
+                        <LinearLayout
+                            style="@style/linearLayoutHorizontal"
+                            android:layout_marginVertical="@dimen/marginVerticalDivider">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/address_preview"
+                                android:textSize="@dimen/headingTextSize" />
+
+                            <TextView
+                                android:id="@+id/quizPreviewAddress"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:layout_weight="2"
+                                android:textSize="@dimen/headingTextSize" />
+
+                        </LinearLayout>
+
+                        //URLs
+
+                        //Web URL
+
+                        <LinearLayout
+                            style="@style/linearLayoutHorizontal"
+                            android:layout_marginVertical="@dimen/marginVerticalDivider">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/webURL_preview"
+                                android:textSize="@dimen/headingTextSize" />
+
+                            <TextView
+                                android:id="@+id/quizWebPreviewUrl"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2"
+                                android:textSize="@dimen/headingTextSize" />
+
+                        </LinearLayout>
+
+                        //PLAY STORE URL
+
+                        <LinearLayout
+                            style="@style/linearLayoutHorizontal"
+                            android:layout_marginVertical="@dimen/marginVerticalDivider">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/psURL_preview"
+                                android:textSize="@dimen/headingTextSize" />
+
+                            <TextView
+                                android:id="@+id/quizPlayStorePreviewUrl"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2"
+                                android:textSize="@dimen/headingTextSize" />
+                        </LinearLayout>
+
+                        //App Store URL
+
+                        <LinearLayout
+                            style="@style/linearLayoutHorizontal"
+                            android:layout_marginVertical="@dimen/marginVerticalDivider">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/asURL_preview"
+                                android:textSize="@dimen/headingTextSize" />
+
+                            <TextView
+                                android:id="@+id/quizAppStorePreviewUrl"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2"
+                                android:textSize="@dimen/headingTextSize" />
+
+                        </LinearLayout>
+
+                        //other URL
+
+                        <LinearLayout
+                            style="@style/linearLayoutHorizontal"
+                            android:layout_marginVertical="@dimen/marginVerticalDivider">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/otherURL_preview"
+                                android:textSize="@dimen/headingTextSize" />
+
+                            <TextView
+                                android:id="@+id/quizOtherPreviewUrl"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2"
+                                android:textSize="@dimen/headingTextSize" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                <TextView
+                    android:id="@+id/quizPreviewNoImageSelected"
+                    style="@style/warningTextView"
+                    android:layout_gravity="center"
+                    android:text="@string/noImageSelected"
+                    android:textSize="@dimen/headingTextSize" />
+
+                //select Image 1
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/selected_image_preview_1"
+                    style="@style/descriptionImageView" />
+
+                //select Image 2
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/selected_image_preview_2"
+                    style="@style/descriptionImageView" />
+
+                //select Image 3
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/selected_image_preview_3"
+                    style="@style/descriptionImageView" />
+
+                //select Image 4
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/selected_image_preview_4"
+                    style="@style/descriptionImageView" />
+
+                //select Image 5
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/selected_image_preview_5"
+                    style="@style/descriptionImageView" />
+
+                //select Image 6
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/selected_image_preview_6"
+                    style="@style/descriptionImageView" />
+
+                //select Image 7
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/selected_image_preview_7"
+                    style="@style/descriptionImageView" />
+
+                //select Image 8
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/selected_image_preview_8"
+                    style="@style/descriptionImageView" />
+
+                //select Image 9
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/selected_image_preview_9"
+                    style="@style/descriptionImageView" />
+
+                //select Image 10
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/selected_image_preview_10"
+                    style="@style/descriptionImageView" />
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:text="@string/product_types" />
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="?colorPrimaryVariant"
+                    android:clipToPadding="true"
+                    app:cardCornerRadius="15dp">
+
+                    <TextView
+                        android:id="@+id/selectedProductTypesPreview"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/internalPadding"
+                        android:textSize="@dimen/headingTextSize" />
+
+                </androidx.cardview.widget.CardView>
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:text="@string/targeted_age" />
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="?colorPrimaryVariant"
+                    android:clipToPadding="true"
+                    app:cardCornerRadius="15dp">
+
+                    <LinearLayout
+                        style="@style/linearLayoutVertical"
+                        android:layout_margin="@dimen/internalPadding">
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/min_preview"
+                                android:textSize="@dimen/headingTextSize" />
+
+                            <TextView
+                                android:id="@+id/quizMinAgePreview"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2"
+                                android:textSize="@dimen/headingTextSize" />
+
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/max_preview"
+                                android:textSize="@dimen/headingTextSize" />
+
+                            <TextView
+                                android:id="@+id/quizMaxAgePreview"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="2"
+                                android:textSize="@dimen/headingTextSize" />
+
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+
+                <LinearLayout
+                    android:id="@+id/age_warning_preview"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center">
+
+                    <ImageView style="@style/warningImageView" />
+
+                    <TextView
+                        style="@style/warningTextView"
+                        android:text="@string/age_warning" />
+
+                </LinearLayout>
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:text="@string/target_area" />
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="?colorPrimaryVariant"
+                    android:clipToPadding="true"
+                    app:cardCornerRadius="15dp">
+
+                    <TextView
+                        android:id="@+id/selectedRegionsPreview"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/internalPadding"
+                        android:textSize="@dimen/headingTextSize" />
+
+                </androidx.cardview.widget.CardView>
+
+
+                <LinearLayout
+                    android:id="@+id/checkOldAnswerPreviewWarning"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:visibility="gone">
+
+                    <ImageView style="@style/warningImageView" />
+
+                    <TextView
+                        style="@style/warningTextView"
+                        android:text="@string/checkCorrectAnswers" />
+                </LinearLayout>
+
+                //Preview question 1
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/question1" />
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/previewQuestion1PreviewCardView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider">
+
+                    <LinearLayout
+                        style="@style/linearLayoutVertical"
+                        android:layout_margin="@dimen/marginVerticalDivider">
+                        //question
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/question1Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion1"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:padding="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 1
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option1Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion1Option1"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 2
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option2Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion1Option2"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 3
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option3Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion1Option3"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option4Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion1Option4"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+
+                        //answer 1
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/correctAnswer" />
+
+                            <TextView
+                                android:id="@+id/previewAnswer1"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                // Q 2
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/question2" />
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/previewQuestion2PreviewCardView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider">
+
+                    <LinearLayout
+                        style="@style/linearLayoutVertical"
+                        android:layout_margin="@dimen/marginVerticalDivider">
+                        //question
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/question2Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion2"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 1
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option1Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion2Option1"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 2
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option2Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion2Option2"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 3
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option3Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion2Option3"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option4Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion2Option4"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/correctAnswer" />
+
+                            <TextView
+                                android:id="@+id/previewAnswer2"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                //Preview question 3
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/question3" />
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/previewQuestion3PreviewCardView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider">
+
+                    <LinearLayout
+                        style="@style/linearLayoutVertical"
+                        android:layout_margin="@dimen/marginVerticalDivider">
+                        //question
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/question3Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion3"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 1
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option1Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion3Option1"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 2
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option2Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion3Option2"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 3
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option3Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion3Option3"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option4Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion3Option4"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/correctAnswer" />
+
+                            <TextView
+                                android:id="@+id/previewAnswer3"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                //Preview question 4
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/question4" />
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/previewQuestion4PreviewCardView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider">
+
+                    <LinearLayout
+                        style="@style/linearLayoutVertical"
+                        android:layout_margin="@dimen/marginVerticalDivider">
+                        //question
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/question4Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion4"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 1
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option1Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion4Option1"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 2
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option2Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion4Option2"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 3
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option3Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion4Option3"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option4Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion4Option4"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/correctAnswer" />
+
+                            <TextView
+                                android:id="@+id/previewAnswer4"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                //Preview question 5
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/question5" />
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/previewQuestion5PreviewCardView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider">
+
+                    <LinearLayout
+                        style="@style/linearLayoutVertical"
+                        android:layout_margin="@dimen/marginVerticalDivider">
+                        //question
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/question5Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion5"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 1
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option1Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion5Option1"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 2
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option2Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion5Option2"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        //option 3
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option3Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion5Option3"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/option4Preview" />
+
+                            <TextView
+                                android:id="@+id/previewQuestion5Option4"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+
+                        <LinearLayout style="@style/linearLayoutHorizontal">
+
+                            <TextView
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider"
+                                android:text="@string/correctAnswer" />
+
+                            <TextView
+                                android:id="@+id/previewAnswer5"
+                                style="@style/subHeadingTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/filesPreviewCardView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider">
+
+
+                    <LinearLayout
+                        style="@style/linearLayoutVertical"
+                        android:layout_margin="@dimen/marginVerticalDivider">
+
+                        <TextView
+                            style="@style/subHeadingTextView"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginVertical="@dimen/marginVerticalDivider"
+                            android:text="@string/totalFileSize" />
+
+                        <TextView
+                            android:id="@+id/previewTotalFileSize"
+                            style="@style/subHeadingTextView"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginVertical="@dimen/marginVerticalDivider" />
+                        <TextView
+                            style="@style/subHeadingTextView"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginVertical="@dimen/marginVerticalDivider"
+                            android:text="@string/totalPrice" />
+
+                        <TextView
+                            android:id="@+id/previewTotalPrice"
+                            style="@style/subHeadingTextView"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginVertical="@dimen/marginVerticalDivider" />
+
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+
+                <LinearLayout
+                    android:id="@+id/finalWarning"
+                    style="@style/linearLayoutHorizontal"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:visibility="gone">
+
+                    <ImageView
+                        style="@style/warningImageView"
+                        android:layout_gravity="center_vertical" />
+
+                    <TextView
+                        android:id="@+id/finalWarningTextView"
+                        style="@style/warningTextView"
+                        android:text="@string/enterAllRequiredDetails"
+                        android:textSize="@dimen/headingTextSize" />
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/finalImageWarning"
+                    style="@style/linearLayoutHorizontal"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:visibility="gone">
+
+                    <ImageView
+                        style="@style/warningImageView"
+                        android:layout_gravity="center_vertical" />
+
+                    <TextView
+                        android:id="@+id/finalImageWarningTextView"
+                        style="@style/warningTextView"
+                        android:text="@string/someImagesAreEmpty"
+                        android:textSize="@dimen/headingTextSize" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/previewButtons"
+                    style="@style/linearLayoutHorizontal"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center">
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/quizPreviewPreviousButton"
+                            style="@style/ButtonTransparent"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/previous" />
+
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/quizSaveButton"
+                            style="@style/ButtonWithBackground"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/save" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/oldPreviewButtons"
+                    style="@style/linearLayoutHorizontal"
+                    android:layout_marginVertical="@dimen/marginVerticalDivider"
+                    android:gravity="center">
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/editOldQuizButton"
+                            style="@style/ButtonTransparent"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/edit" />
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/cloneQuizButton"
+                            style="@style/ButtonWithBackground"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/clone" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

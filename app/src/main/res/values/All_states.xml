@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    //states
+    <string name="AndamanAndNicobarIslands">Andaman and Nicobar Islands</string>
+    <string name="AndhraPradesh">Andhra Pradesh</string>
+    <string name="ArunachalPradesh">Arunachal Pradesh</string>
+    <string name="Assam">Assam</string>
+    <string name="Bihar">Bihar</string>
+    <string name="Chandigarh">Chandigarh</string>
+    <string name="Chhattisgarh">Chhattisgarh</string>
+    <string name="DadraAndNagarHaveli">Dadra and Nagar Haveli</string>
+    <string name="DamanAndDiu">Daman and Diu</string>
+    <string name="Delhi">Delhi</string>
+    <string name="Goa">Goa</string>
+    <string name="Gujarat">Gujarat</string>
+    <string name="Haryana">Haryana</string>
+    <string name="HimachalPradesh">Himachal Pradesh</string>
+    <string name="JammuAndKashmir">Jammu and Kashmir</string>
+    <string name="Jharkhand">Jharkhand</string>
+    <string name="Karnataka">Karnataka</string>
+    <string name="Kerala">Kerala</string>
+    <string name="Lakshadweep">Lakshadweep</string>
+    <string name="MadhyaPradesh">Madhya Pradesh</string>
+    <string name="Maharashtra">Maharashtra</string>
+    <string name="Manipur">Manipur</string>
+    <string name="Meghalaya">Meghalaya</string>
+    <string name="Mizoram">Mizoram</string>
+    <string name="Nagaland">Nagaland</string>
+    <string name="Odisha">Odisha</string>
+    <string name="Puducherry">Puducherry</string>
+    <string name="Punjab">Punjab</string>
+    <string name="Rajasthan">Rajasthan</string>
+    <string name="Sikkim">Sikkim</string>
+    <string name="TamilNadu">Tamil Nadu</string>
+    <string name="Telangana">Telangana</string>
+    <string name="Tripura">Tripura</string>
+    <string name="Uttaranchal">Uttaranchal</string>
+    <string name="UttarPradesh">Uttar Pradesh</string>
+    <string name="WestBengal">West Bengal</string>
+
+    <string-array name="states">
+        <item>-- Select State --</item>
+        <item>Andaman and Nicobar Islands</item>
+        <item>Andhra Pradesh</item>
+        <item>Arunachal Pradesh</item>
+        <item>Assam</item>
+        <item>Bihar</item>
+        <item>Chandigarh</item>
+        <item>Chhattisgarh</item>
+        <item>Dadra and Nagar Haveli</item>
+        <item>Daman and Diu</item>
+        <item>Delhi</item>
+        <item>Goa</item>
+        <item>Gujarat</item>
+        <item>Haryana</item>
+        <item>Himachal Pradesh</item>
+        <item>Jammu and Kashmir</item>
+        <item>Jharkhand</item>
+        <item>Karnataka</item>
+        <item>Kerala</item>
+        <item>Ladakh</item>
+        <item>Lakshadweep</item>
+        <item>Madhya Pradesh</item>
+        <item>Maharashtra</item>
+        <item>Manipur</item>
+        <item>Meghalaya</item>
+        <item>Mizoram</item>
+        <item>Nagaland</item>
+        <item>Orissa</item>
+        <item>Pondicherry</item>
+        <item>Punjab</item>
+        <item>Rajasthan</item>
+        <item>Sikkim</item>
+        <item>Tamil Nadu</item>
+        <item>Telangana</item>
+        <item>Tripura</item>
+        <item>Uttaranchal</item>
+        <item>Uttar Pradesh</item>
+        <item>West Bengal</item>
+    </string-array>
+
+</resources>

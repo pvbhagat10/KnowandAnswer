@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="nicobarDistrict">
+        <item>Car Nicobar</item>
+        <item>Great Nicobar</item>
+        <item>Nancowry</item>
+    </string-array>
+
+    <string-array name="NorthAndMiddleAndamanDistrict">
+    <item>Diglipur</item>
+    <item>Mayabunder</item>
+    <item> Rangat</item>
+    </string-array>
+
+    <string-array name="southAndamanDistrict">
+    <item>Ferrargunj</item>
+    <item>Little Andaman</item>
+    <item>Port Blair</item>
+    </string-array>
+
+
+    //Andaman And Nicobar Islands State
+    <string-array name="AndamanAndNicobar">
+        <item>Nicobar</item>
+        <item>North and Middle Andaman</item>
+        <item>South Andaman</item>
+    </string-array>
+
+    //Andaman And Nicobar Islands State Checkboxes
+    <string-array name="AndamanAndNicobarAll">
+        <item>Nicobar District</item>
+        <item>North and Middle Andaman District</item>
+        <item>South Andaman District</item>
+    </string-array>
+
+    <string name="NicobarDistrict">Nicobar District</string>
+    <string name="NorthAndMiddleAndamanDistrict">North and Middle Andaman District</string>
+    <string name="SouthAndamanDistrict">South Andaman District</string>
+
+    //Nicobar Region
+    <string name="carNicobar">Car Nicobar</string>
+    <string name="greatNicobar">Great Nicobar</string>
+    <string name="nancowry">Nancowry</string>
+
+    //North and Middle Andaman Region
+    <string name="diglipur">Diglipur</string>
+    <string name="mayabunder">Mayabunder</string>
+    <string name="rangat">Rangat</string>
+
+    //South Andaman Region
+    <string name="ferrargunj">Ferrargunj</string>
+    <string name="littleAndaman">Little Andaman</string>
+    <string name="portBlair">Port Blair</string>
+
+
+    <string-array name="Chandigarh">
+        <item>Chandigarh</item>
+    </string-array>
+
+    <string-array name="DadraAndNagarHaveli">
+        <item>Dadra &amp; Nagar Haveli</item>
+    </string-array>
+
+    <string-array name="DamanAndDiu">
+        <item>Daman</item>
+        <item>Diu</item>
+    </string-array>
+
+    <string-array name="Delhi">
+        <item>Central Delhi</item>
+        <item>East Delhi</item>
+        <item>New Delhi</item>
+        <item>North Delhi</item>
+        <item>North East Delhi</item>
+        <item>North West Delhi</item>
+        <item>Shahdara</item>
+        <item>South Delhi</item>
+        <item>South East Delhi</item>
+        <item>South West Delhi</item>
+        <item>West Delhi</item>
+    </string-array>
+
+    <string-array name="Ladakh">
+        <item>Kargil</item>
+        <item>Leh</item>
+    </string-array>
+
+    <string-array name="Lakshadweep">
+        <item>Lakshadweep</item>
+    </string-array>
+
+    <string-array name="Goa">
+        <item>North Goa</item>
+        <item>South Goa</item>
+    </string-array>
+
+    <string-array name="Pondicherry">
+        <item>Karaikal</item>
+        <item>Mahe</item>
+        <item>Puducherry</item>
+        <item>Yanam</item>
+    </string-array>
+
+    <string-array name="Sikkim">
+        <item>East Sikkim</item>
+        <item>North Sikkim</item>
+        <item>South Sikkim</item>
+        <item>West Sikkim</item>
+    </string-array>
+</resources>

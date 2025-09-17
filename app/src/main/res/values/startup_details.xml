@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="startup_types">
+        <item>AR VR(Augmented + Virtual Reality)</item>
+        <item>Advertising</item>
+        <item>Aeronautics Aerospace \u0026 Defence</item>
+        <item>Agriculture</item>
+        <item>Airport Operations</item>
+        <item>Analytics</item>
+        <item>Animation</item>
+        <item>Architecture Interior Design</item>
+        <item>Art &amp; Photography</item>
+        <item>Artificial Intelligence(AI)</item>
+        <item>Automotive</item>
+        <item>BioTechnology</item>
+        <item>Chemicals</item>
+        <item>Computer Vision</item>
+        <item>Construction</item>
+        <item>Dating Matrimonial</item>
+        <item>Design</item>
+        <item>Education</item>
+        <item>Enterprise Software</item>
+        <item>Events</item>
+        <item>Fashion</item>
+        <item>Finance Technology</item>
+        <item>Food &amp; Beverages</item>
+        <item>Green Technology</item>
+        <item>Healthcare &amp; LifeSciences</item>
+        <item>House-Hold Services</item>
+        <item>Human Resources</item>
+        <item>Indic Language</item>
+        <item>Internet of Things(IoT)</item>
+        <item>IT services</item>
+        <item>Logistics</item>
+        <item>Marketing</item>
+        <item>Media &amp; Entertainment</item>
+        <item>Non-Renewable Energy</item>
+        <item>Nanotechnology</item>
+        <item>Passenger Experience</item>
+        <item>Pets &amp; Animals</item>
+        <item>Professional &amp; Commercial Services</item>
+        <item>Real Estate</item>
+        <item>Renewable Energy</item>
+        <item>Retail</item>
+        <item>Other Speciality Retailers</item>
+        <item>Robotics</item>
+        <item>Safety</item>
+        <item>Security Solutions</item>
+        <item>Social Impact</item>
+        <item>Social Network</item>
+        <item>Sports</item>
+        <item>Technology Hardware</item>
+        <item>Telecommunication &amp; Networking</item>
+        <item>Textile &amp; Apparel</item>
+        <item>Transportation &amp; Storage</item>
+        <item>Travel &amp; Tourism</item>
+        <item>Waste Management</item>
+        <item>Others</item>
+    </string-array>
+
+    <string-array name="startup_stage">
+        <item>Ideation Stage Startup</item>
+        <item>Validation Stage Startup</item>
+        <item>Early Traction Startup</item>
+        <item>Scaling Stage Startup</item>
+    </string-array>
+
+    <string name="ar_vr">AR VR(Augmented + Virtual Reality)</string>
+    <string name="advertising">Advertising</string>
+    <string name="aeronauticsAerospaceAndDefence">Aeronautics Aerospace \u0026 Defence</string>
+    <string name="agriculture">Agriculture</string>
+    <string name="airportOperations">Airport Operations</string>
+    <string name="analytics">Analytics</string>
+    <string name="animation">Animation</string>
+    <string name="architectureInteriorDesign">Architecture Interior Design</string>
+    <string name="artAndPhotography">Art &amp; Photography</string>
+    <string name="artificialIntelligence">Artificial Intelligence(AI)</string>
+    <string name="automotive">Automotive</string>
+    <string name="bioTechnology">BioTechnology</string>
+    <string name="chemicals">Chemicals</string>
+    <string name="computerVision">Computer Vision</string>
+    <string name="construction">Construction</string>
+    <string name="datingMatrimonial">Dating Matrimonial</string>
+    <string name="design">Design</string>
+    <string name="education">Education</string>
+    <string name="enterpriseSoftware">Enterprise Software</string>
+    <string name="events">Events</string>
+    <string name="fashion">Fashion</string>
+    <string name="financeTechnology">Finance Technology</string>
+    <string name="foodAndBeverages">Food &amp; Beverages</string>
+    <string name="greenTechnology">Green Technology</string>
+    <string name="healthcareAndLifeSciences">Healthcare &amp; LifeSciences</string>
+    <string name="houseHoldServices">House-Hold Services</string>
+    <string name="humanResources">Human Resources</string>
+    <string name="indicLanguage">Indic Language</string>
+    <string name="iot">Internet of Things(IoT)</string>
+    <string name="itServices">IT services</string>
+    <string name="logistics">Logistics</string>
+    <string name="marketing">Marketing</string>
+    <string name="mediaAndEntertainment">Media &amp; Entertainment</string>
+    <string name="nonRenewableEnergy">Non-Renewable Energy</string>
+    <string name="nanotechnology">Nanotechnology</string>
+    <string name="passengerExperience">Passenger Experience</string>
+    <string name="petsAndAnimals">Pets &amp; Animals</string>
+    <string name="professionalAndCommercialServices">Professional &amp; Commercial Services</string>
+    <string name="realEstate">Real Estate</string>
+    <string name="renewableEnergy">Renewable Energy</string>
+    <string name="retail">Retail</string>
+    <string name="OtherSpecialityRetail">Other Speciality Retailers</string>
+    <string name="robotics">Robotics</string>
+    <string name="safety">Safety</string>
+    <string name="securitySolutions">Security Solutions</string>
+    <string name="socialImpact">Social Impact</string>
+    <string name="socialNetwork">Social Network</string>
+    <string name="sports">Sports</string>
+    <string name="technologyHardware">Technology Hardware</string>
+    <string name="telecommunicationAndNetworking">Telecommunication &amp; Networking</string>
+    <string name="textileAndApparel">Textile &amp; Apparel</string>
+    <string name="transportation">Transportation &amp; Storage</string>
+    <string name="travelAndTourism">Travel &amp; Tourism</string>
+    <string name="wasteManagement">Waste Management</string>
+    <string name="otherTypes">Others</string>
+
+
+    </resources>

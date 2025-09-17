@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rv_posts"
+    style="@style/linearLayoutVertical"
+    android:layout_gravity="center_horizontal"
+    android:elevation="20dp"
+    app:cardCornerRadius="10dp">
+
+    <androidx.cardview.widget.CardView
+        style="@style/linearLayoutVertical"
+        android:backgroundTint="?colorPrimaryVariant"
+        app:cardCornerRadius="@dimen/internalPadding">
+
+        <LinearLayout
+            style="@style/linearLayoutHorizontal"
+            android:layout_margin="@dimen/internalPadding">
+
+            <LinearLayout
+                style="@style/linearLayoutVerticalDivider"
+                android:layout_weight="1"
+                android:layout_height="match_parent">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/postsImage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    style="@style/displayImageView"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/linearLayoutVerticalDivider"
+                android:layout_weight="2"
+                android:layout_gravity="center"
+                android:layout_marginStart="8dp">
+
+                <TextView
+                    android:id="@+id/title"
+                    style="@style/headingTextView"
+                    android:layout_gravity="start"
+                    android:layout_margin="@dimen/marginVerticalDivider"
+                    android:text="@string/Title_quiz" />
+
+                <TextView
+                    android:id="@+id/description"
+                    style="@style/subHeadingTextView"
+                    android:layout_gravity="start"
+                    android:layout_margin="@dimen/marginVerticalDivider"
+                    android:text="@string/short_description_product"
+                    android:maxLines="2"/>
+
+                <TextView
+                    android:id="@+id/date"
+                    style="@style/subHeadingTextView"
+                    android:layout_gravity="start"
+                    android:layout_margin="@dimen/marginVerticalDivider"
+                    android:text="@string/date" />
+
+                <TextView
+                    android:id="@+id/price"
+                    style="@style/subHeadingTextView"
+                    android:layout_gravity="start"
+                    android:layout_margin="@dimen/marginVerticalDivider"
+                    android:text="@string/pricing" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <LinearLayout style="@style/linearLayoutHorizontal">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/deleteBtn"
+            style="@style/linearLayoutVerticalDivider"
+            android:layout_margin="@dimen/marginVerticalDivider"
+            android:backgroundTint="?attr/colorPrimaryVariant"
+            app:cardCornerRadius="@dimen/internalPadding">
+
+            <TextView
+                style="@style/subHeadingTextView"
+                android:layout_margin="@dimen/internalPadding"
+                android:layout_marginHorizontal="@dimen/internalPadding"
+                android:text="@string/delete"
+                android:textColor="@color/red_primary" />
+
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/viewBtn"
+            style="@style/linearLayoutVerticalDivider"
+            android:layout_margin="@dimen/marginVerticalDivider"
+            android:backgroundTint="?attr/colorPrimaryVariant"
+            app:cardCornerRadius="@dimen/internalPadding">
+
+            <LinearLayout
+                style="@style/linearLayoutHorizontal"
+                android:layout_margin="@dimen/internalPadding"
+                android:gravity="center">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_eye_12" />
+
+                <TextView
+                    style="@style/subHeadingTextView"
+                    android:layout_marginHorizontal="@dimen/internalPadding"
+                    android:text="@string/view"
+                    android:textColor="@color/button_blue" />
+
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/activateBtn"
+            style="@style/linearLayoutVerticalDivider"
+            android:layout_margin="@dimen/marginVerticalDivider"
+            android:backgroundTint="?attr/colorPrimaryVariant"
+            app:cardCornerRadius="@dimen/internalPadding">
+
+            <TextView
+                android:id="@+id/changeStatus"
+                style="@style/subHeadingTextView"
+                android:layout_margin="@dimen/internalPadding"
+                android:layout_marginHorizontal="@dimen/internalPadding"
+                android:text="@string/activate"
+                android:textColor="@color/button_green" />
+
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+</LinearLayout>

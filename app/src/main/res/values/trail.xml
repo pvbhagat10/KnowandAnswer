@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="all_courses">All Courses</string>
+
+    <string name="science">Science</string>
+    <string name="physics">Physics</string>
+    <string name="math">Math</string>
+    <string name="chemistry">Chemistry</string>
+
+    <string name="arts">Arts</string>
+    <string name="economics">Economics</string>
+    <string name="history">History</string>
+    <string name="politicalScience">Political Science</string>
+
+    <string name="commerce">Commerce </string>
+    <string name="accountancy">Accountancy</string>
+    <string name="businessStudies">Business Studies</string>
+    <string name="physicalEducation">Physical Education</string>
+
+</resources>

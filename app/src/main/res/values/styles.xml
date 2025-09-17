@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="scrollview">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="displayImageView" parent="">
+        <item name="android:layout_width">@dimen/imageview</item>
+        <item name="android:layout_height">@dimen/imageview</item>
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/imageViewCorner</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="contentDescription">@string/displayImage</item>
+        <item name="android:src">@drawable/ic_baseline_image_200</item>
+    </style>
+
+    <style name="descriptionImageView" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/imageViewCorner</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:layout_margin">@dimen/descriptionImageMargin</item>
+        <item name="contentDescription">@string/descriptionImage</item>
+        <item name="android:src">@drawable/ic_baseline_image_200</item>
+    </style>
+
+    <style name="textInputField" parent="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingVertical">@dimen/textInputFieldPadding</item>
+    </style>
+
+    <style name="textInputFieldEdittext">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:elevation">@dimen/textInputFieldElevation</item>
+    </style>
+
+    <style name="ButtonWithBackground">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:layout_marginHorizontal">20dp</item>
+        <item name="android:background">@drawable/circular_button_with_background</item>
+        <item name="android:backgroundTint">@null</item>
+        <item name="android:paddingHorizontal">32dp</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="ButtonTransparent">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:layout_marginHorizontal">20dp</item>
+        <item name="android:background">@drawable/circular_button_transparent</item>
+        <item name="android:textColor">@color/red_primary</item>
+        <item name="android:paddingHorizontal">32dp</item>
+        <item name="android:backgroundTint">@null</item>
+    </style>
+
+    <style name="switchLayout">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">end</item>
+        <item name="android:layout_marginStart">@dimen/switchStartMargin</item>
+    </style>
+
+    <style name="headingTextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginVertical">@dimen/headingTextViewMarginVertical</item>
+        <item name="android:layout_marginStart">@dimen/headingMarginStart</item>
+        <item name="android:textSize">@dimen/headingTextSize</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="subHeadingTextView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:textSize">@dimen/headingTextSize</item>
+    </style>
+
+    <style name="selectedRegionHeadingTextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginVertical">@dimen/headingTextViewMarginVertical</item>
+        <item name="android:layout_marginStart">@dimen/selectedRegionMarginHorizontal</item>
+        <item name="android:textSize">@dimen/headingTextSize</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="selectedRegionsTextView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/headingTextSize</item>
+        <item name="android:layout_marginHorizontal">@dimen/selectedRegionMarginHorizontal</item>
+    </style>
+
+    <style name="warningTextView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginHorizontal">@dimen/textViewMarginHorizontal</item>
+        <item name="android:textColor">@color/red_primary</item>
+    </style>
+
+    <style name="warningImageView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:src">@drawable/ic_outline_error_outline_12</item>
+    </style>
+
+    <style name="cornerCardView" parent="@style/Widget.MaterialComponents.CardView">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.MaterialCardView.Corner</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.MaterialCardView.Corner" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopRight">80dp</item>
+        <item name="cornerSizeTopLeft">8dp</item>
+        <item name="cornerSizeBottomRight">8dp</item>
+        <item name="cornerSizeBottomLeft">8dp</item>
+    </style>
+</resources>

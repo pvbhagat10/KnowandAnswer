@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="Gujarat">
+        <item>Ahmedabad</item>
+        <item>Amreli</item>
+        <item>Anand</item>
+        <item>Aravalli</item>
+        <item>Banaskantha (Palanpur)</item>
+        <item>Bharuch</item>
+        <item>Bhavnagar</item>
+        <item>Botad</item>
+        <item>Chhota Udepur</item>
+        <item>Dahod</item>
+        <item>Dangs (Ahwa)</item>
+        <item>Devbhoomi Dwarka</item>
+        <item>Gandhinagar</item>
+        <item>Gir Somnath</item>
+        <item>Jamnagar</item>
+        <item>Junagadh</item>
+        <item>Kachchh</item>
+        <item>Kheda (Nadiad)</item>
+        <item>Mahisagar</item>
+        <item>Mehsana</item>
+        <item>Morbi</item>
+        <item>Narmada (Rajpipla)</item>
+        <item>Navsari</item>
+        <item>Panchmahal (Godhra)</item>
+        <item>Patan</item>
+        <item>Porbandar</item>
+        <item>Rajkot</item>
+        <item>Sabarkantha (Himmatnagar)</item>
+        <item>Surat</item>
+        <item>Surendranagar</item>
+        <item>Tapi (Vyara)</item>
+        <item>Vadodara</item>
+        <item>Valsad</item>
+    </string-array>
+
+</resources>

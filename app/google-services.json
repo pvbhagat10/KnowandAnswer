@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "635454306108",
+    "project_id": "ka-know-and-answer",
+    "storage_bucket": "ka-know-and-answer.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:635454306108:android:fd8f497691c3d489fe5039",
+        "android_client_info": {
+          "package_name": "com.ehika.kaknowandanswer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "635454306108-2s6qop1af4sjcpbbthgddnm24l419vgg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAjuhi6v3W_eDCboiTxxnDVPHUa0wQkOI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "635454306108-2s6qop1af4sjcpbbthgddnm24l419vgg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

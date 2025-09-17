@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    app bar
+    <dimen name="appbarHeight">56dp</dimen>
+    <dimen name="zero">0dp</dimen>
+    <dimen name="appbarHorizontalMargin">10dp</dimen>
+
+    text input field
+    <dimen name="textInputFieldPadding">8dp</dimen>
+    <dimen name="textInputFieldElevation">20dp</dimen>
+    <dimen name="headingTextSize">18sp</dimen>
+    <dimen name="headingTextViewMarginVertical">5dp</dimen>
+    <dimen name="headingMarginStart">2dp</dimen>
+    <dimen name="textViewMarginHorizontal">5dp</dimen>
+    <dimen name="spinnerTextViewMarginTop">10dp</dimen>
+    <dimen name="selectedRegionMarginHorizontal">10dp</dimen>
+    <dimen name="appBarTextSize">20sp</dimen>
+
+    imageView
+    <dimen name="imageview">200dp</dimen>
+    <dimen name="imageViewCorner">20dp</dimen>
+    <dimen name="descriptionImageMargin">5dp</dimen>
+
+    switch
+    <dimen name="switchStartMargin">10dp</dimen>
+
+    <dimen name="marginVerticalDivider">5dp</dimen>
+    <dimen name="internalPadding">8dp</dimen>
+
+</resources>

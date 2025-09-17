@@ -1,0 +1,218 @@
+<resources>
+    <string name="app_name">KA : Know and Answer</string>
+    <string name="ka">KA: Know and Answer</string>
+
+    <string name="home">Home</string>
+    <string name="notification">Notifications</string>
+    <string name="wishlist">Wishlist</string>
+    <string name="search">Search(Name of Startup)</string>
+    <string name="saved_su">Saved</string>
+    <string name="feedback">Feedback</string>
+    <string name="selectImage">Select Image</string>
+    <string name="changeImage">Change Image</string>
+    <string name="profile_details">Profile Details</string>
+    <string name="more">More</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="submit">Submit</string>
+    <string name="fullName">Enter Full Name</string>
+    <string name="referralCode">Enter Referral Code</string>
+    <string name="haveReferralCode">Have Referral Code ?</string>
+    <string name="companyName">Company Name</string>
+    <string name="contact">Contact No.</string>
+    <string name="contact_dummy">+9197978464687</string>
+    <string name="s_description">Short Description(optional)</string>
+    <string name="description">Description</string>
+    <string name="details_image_description">Startup Image</string>
+    <string name="startUp_type">Start-Up Type</string>
+    <string name="startUp_types">Start-Up Types</string>
+    <string name="your_location">Your Location</string>
+    <string name="startup_stage">Start-Up Stage</string>
+    <string name="state">State / UT</string>
+    <string name="district">District</string>
+    <string name="region">Region</string>
+    <string name="address">Address</string>
+    <string name="url_optional">URL(optional with https://)</string>
+    <string name="edit_details">Edit Details</string>
+    <string name="send_feedback">Send Feedback</string>
+    <string name="addRegions">Add Regions</string>
+    <string name="addProductTypes">Add Product Types</string>
+    <string name="update">Update</string>
+    <string name="service_location">Where do you provide service?</string>
+    <string name="want_sign_out">Do you want to Sign Out?</string>
+    <string name="cancel">Cancel</string>
+    <string name="ehi">EHI : Entrepreneurs Hub of India</string>
+    <string name="edit_other_details">Edit Other Details</string>
+
+    <string name="quiz_">Quiz</string>
+    <string name="video_quiz_">Video Quiz</string>
+    <string name="survey_">Survey</string>
+    <string name="ads">Ads</string>
+    <string name="poll">Poll</string>
+    <string name="form">Form</string>
+
+
+    <string name="profile">Profile</string>
+    <string name="quiz">Create Quiz</string>
+    <string name="video_quiz">Create Video Quiz</string>
+    <string name="survey">Create Survey</string>
+    <string name="feed">Create Ads</string>
+    <string name="wallet">Wallet</string>
+    <string name="charges">Charges</string>
+    <string name="pricing">Pricing</string>
+    <string name="posts">Posts</string>
+    <string name="records">Records</string>
+
+    <string name="quizPosts">Quiz Posts</string>
+    <string name="videoQuizPosts">Video Quiz Posts</string>
+    <string name="feedImagePosts">Feed Image Posts</string>
+    <string name="feedVideoPosts">Feed Video Posts</string>
+
+
+    <string name="view">View</string>
+    <string name="activate">Activate</string>
+    <string name="deactivate">Deactivate</string>
+    <string name="delete">Delete</string>
+    <string name="postActivated">Post activated.</string>
+    <string name="postDeactivated">Post deactivated.</string>
+    <string name="postStatusNotChanged">Post status not changed.</string>
+
+
+    <string name="available_balance">Available Balance</string>
+    <string name="add_funds">Add Funds</string>
+    <string name="withdraw">Withdraw</string>
+    <string name="daily_limit">Daily Limit</string>
+    <string name="rupees">\u20B9</string>
+    <string name="zero">0.00</string>
+    <string name="today_usage">Today\'s Usage</string>
+    <string name="no_data_available">No Data Available</string>
+    <string name="view_transaction">View Transactions</string>
+    <string name="daily_usage">Daily Usage</string>
+    <string name="enter_amount">Enter Amount</string>
+
+    <string name="Title_quiz">Quiz Title</string>
+    <string name="Title_feed">Feed Title</string>
+    <string name="name_company">Company Name</string>
+    <string name="description_product">Product Description</string>
+    <string name="short_description_product">Product Short Description(optional)</string>
+    <string name="date">Date</string>
+    <string name="short_description">Product Short Description</string>
+    <string name="product_type">Product Type</string>
+    <string name="product_types">Product Types</string>
+    <string name="contact_optional">Contact No.(optional)</string>
+    <string name="address_optional">Address(optional)</string>
+    <string name="webURL">Website URL</string>
+    <string name="psURL">Play Store URL</string>
+    <string name="asURL">App Store URL</string>
+    <string name="otherURL">Other URL</string>
+    <string name="target_area">Targeted Area</string>
+    <string name="show_selected_regions">Show Selected Regions</string>
+    <string name="regions">Regions</string>
+
+    <string name="Title_quiz_preview">Quiz Title:- </string>
+    <string name="name_company_preview">Company Name :- </string>
+    <string name="description_product_preview">Product Description :- </string>
+    <string name="short_description_product_preview">Product Short Description :- </string>
+    <string name="product_type_preview">Product Type :- </string>
+    <string name="product_types_preview">Product Types :- </string>
+    <string name="contact_preview">Contact No. :- </string>
+    <string name="address_preview">Address :- </string>
+    <string name="webURL_preview">Website URL :- </string>
+    <string name="psURL_preview">Play Store URL :- </string>
+    <string name="asURL_preview">App Store URL :- </string>
+    <string name="otherURL_preview">Other URL :- </string>
+    <string name="target_area_preview">Targeted Area :- </string>
+    <string name="show_selected_regions_preview">Show Selected Regions :- </string>
+    <string name="regions_preview">Regions :- </string>
+
+    <string name="contact_profile">Contact\u0020:-\u0020\u0020</string>
+    <string name="startup_stage_profile">Start-Up Stage\u0020:-\u0020\u0020</string>
+    <string name="startUp_type_profile">Start-Up Type\u0020:-\u0020\u0020</string>
+    <string name="address_profile">Address\u0020:-\u0020\u0020</string>
+    <string name="startup_image">Startup Image</string>
+    <string name="url">URL\u0020:-\u0020\u0020</string>
+
+    Buttons
+    <string name="all">All</string>
+    <string name="next">Next</string>
+    <string name="nextQuestion">Next Question</string>
+    <string name="previous">Previous</string>
+    <string name="preview">Preview</string>
+    <string name="clear">Clear</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="clone">Clone</string>
+    <string name="done">Done</string>
+    <string name="show">Show</string>
+
+    <string name="displayImage">Display Picture</string>
+    <string name="descriptionImage">Description Picture</string>
+
+    <string name="showURLs">Do you want to show URLs?</string>
+    <string name="show_contact">Do you want to show your contact no.?</string>
+    <string name="show_product_type">Show product types.</string>
+    <string name="show_select_regions">Show Regions.</string>
+    <string name="noOfImages">No. of Images you want to upload:-  </string>
+    <string name="selectedProductTypes">Selected Product Types</string>
+
+    <string name="create_quiz">Create Quiz</string>
+
+    <string name="targetedAudience">Targeted Audience</string>
+    <string name="regionType">Select Type of Region</string>
+    <string name="enterDetails">Enter Details</string>
+    <string name="selectProductTypesAndImages">Select Product Types and Images</string>
+    <string name="checkboxText">Checkbox Text</string>
+    <string name="selectFeedType">Select Feed Type</string>
+
+    Final warnings
+    <string name="enterQuizTitle">ENTER QUIZ TITLE</string>
+    <string name="enterCompanyName">ENTER COMPANY NAME</string>
+    <string name="enterDescription">ENTER DESCRIPTION</string>
+    <string name="enterUrlWithHTTP">Enter URL with https://</string>
+    <string name="selectProductTypes">Select Product Types</string>
+    <string name="selectRegions">Select Regions</string>
+    <string name="noImageSelected">No Image Selected</string>
+    <string name="enterQuestion">Enter Question</string>
+    <string name="enterAnswerOption">Enter Answer Option</string>
+    <string name="someImagesAreEmpty">Some Images are Empty.</string>
+    <string name="enterAllRequiredDetails">Enter all the required Details.</string>
+    <string name="imagesNotUploaded">Images not Uploaded.</string>
+    <string name="totalFileSize">Size of all the files</string>
+    <string name="totalPrice">Total Price</string>
+
+    <string-array name="regionTypes">
+        <item>--Select Region Type--</item>
+        <item>States</item>
+        <item>Districts</item>
+        <item>Small Regions</item>
+    </string-array>
+
+    <string-array name="empty" />
+
+    <string-array name="feedType">
+        <item>--Select Feed Type --</item>
+        <item>Image</item>
+        <item>Video</item>
+    </string-array>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="continueWithGoogle">Continue with google</string>
+    <string name="alreadyAUser">Already a User?</string>
+    <string name="enterEmail">Enter Email Id</string>
+    <string name="enterPassword">Enter Password</string>
+    <string name="logIn">Log In</string>
+    <string name="signIn">Sign in</string>
+    <string name="signUp">Sign up</string>
+    <string name="mobileNo">Mobile No.</string>
+    <string name="createNewAccount">Create New Account</string>
+    <string name="or">OR</string>
+    <string name="continuee">Continue</string>
+    <string name="forgotPassword">Forgot Password?</string>
+    <string name="_91">+91</string>
+    <string name="verify">Verify</string>
+    <string name="verify_mobile">Verify mobile</string>
+    <string name="get_otp">GET OTP</string>
+    <string name="user_details">User Details</string>
+
+
+</resources>

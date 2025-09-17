@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    tools:context=".activititesAndFragments.fragments.logIn.SignUpFragment">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="10dp"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="@string/ka"
+            android:textColor="@color/red_primary"
+            android:textSize="30sp"
+            android:textStyle="italic|bold" />
+
+    </FrameLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout style="@style/linearLayoutVertical12dpMargin">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/signUp"
+                android:textSize="30sp"
+                android:textColor="@color/red_primary"
+                android:layout_gravity="end"
+                android:layout_marginBottom="10dp"
+                android:layout_marginHorizontal="10dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingVertical="@dimen/textInputFieldPadding">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="70dp"
+                        android:layout_marginEnd="8dp"
+                        android:enabled="false"
+                        android:paddingStart="10dp"
+                        style="@style/textInputField"
+                        tools:ignore="RtlSymmetry">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            style="@style/textInputFieldEdittext"
+                            android:inputType="phone"
+                            android:text="@string/_91"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/email"
+                        style="@style/textInputField">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/phoneNumber"
+                        style="@style/textInputFieldEdittext"
+                        android:inputType="phone"
+                        android:hint="@string/mobileNo"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/loginBtn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="40dp"
+                    android:layout_marginVertical="12dp"
+                    android:background="@drawable/circular_button_transparent"
+                    android:text="@string/get_otp"
+                    android:textColor="@color/red_primary"
+                    app:backgroundTint="@null" />
+
+            <LinearLayout
+                android:layout_marginVertical="12dp"
+                style="@style/linearLayoutHorizontal"
+                android:gravity="center">
+
+                <View
+                    android:layout_weight="5"
+                    android:layout_width="0dp"
+                    android:background="@color/red_primary"
+                    android:layout_height="1dp" />
+                <TextView
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="@string/or"/>
+
+                <View
+                    android:layout_weight="5"
+                    android:layout_width="0dp"
+                    android:background="@color/red_primary"
+                    android:layout_height="1dp"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/headingTextSize"
+                android:textStyle="bold"
+                android:text="@string/alreadyAUser"/>
+
+            <Button
+                android:id="@+id/LogInButtonSignUpFragment"
+                android:layout_marginTop="10dp"
+                style="@style/ButtonTransparent"
+                android:text="@string/logIn"/>
+        </LinearLayout>
+
+
+
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

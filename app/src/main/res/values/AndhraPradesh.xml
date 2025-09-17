@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    //Andhra Pradesh State
+    <string-array name="AndhraPradesh">
+        <item>Allurisitharamaraju</item>
+        <item>"Ananthapuramu"</item>
+        <item>"Chittoor"</item>
+        <item>"East Godavari"</item>
+        <item>"Guntur"</item>
+        <item>"Krishna"</item>
+        <item>"Kurnool"</item>
+        <item>"Prakasam"</item>
+        <item>"Srikakulam"</item>
+        <item>"Sri Potti Sriramulu Nellore"</item>
+        <item>"Visakhapatnam"</item>
+        <item>"Vizianagaram"</item>
+        <item>"West Godavari"</item>
+        <item>"YSR"</item>
+    </string-array>
+
+    //Andhra Pradesh State Checkboxes
+    <string-array name="AndhraPradeshAll">
+        <item>Andhra Pradesh State</item>
+        <item>"Anantapur"</item>
+        <item>"Chittoor"</item>
+        <item>"East Godavari"</item>
+        <item>"Guntur"</item>
+        <item>"Krishna"</item>
+        <item>"Kurnool"</item>
+        <item>"Prakasam"</item>
+        <item>"Srikakulam"</item>
+        <item>"Sri Potti Sriramulu Nellore"</item>
+        <item>"Visakhapatnam"</item>
+        <item>"Vizianagaram"</item>
+        <item>"West Godavari"</item>
+        <item>"YSR"</item>
+    </string-array>
+
+    //Anantapur District
+
+
+    //Right Anantapur Region
+    <string name="Anantapuram">Anantapuram</string>
+    <string name="Dharmavaram">Dharmavaram</string>
+    <string name="Hindupuram">Hindupuram</string>
+    <string name="Kalyanadurgam">Kalyanadurgam</string>
+    <string name="Kanekallu">Kanekallu</string>
+    <string name="Nallamada">Nallamada</string>
+    <string name="Puttaparthi">Puttaparthi</string>
+    <string name="Singanamala">Singanamala</string>
+    <string name="Urvakonda">Urvakonda</string>
+
+    //Left Anantapur Region
+    <string name="Chennekothapalle">Chennekothapalle</string>
+    <string name="Gooty">Gooty</string>
+    <string name="Kadiri">Kadiri</string>
+    <string name="Kambadur">Kambadur</string>
+    <string name="Madakasira">Madakasira</string>
+    <string name="Penukonda">Penukonda</string>
+    <string name="Rayadurgam">Rayadurgam</string>
+    <string name="Tadipatri">Tadipatri</string>
+
+    <string name="AnantapuramRegion">Anantapuram, Kudair, Atmakur, Raptadu, Garladinne
+    </string>
+    <string name="SinganamalaRegion">Singanamala, B.K. Samudram, Narpala
+    </string>
+    <string name="RegionGooty">Gooty, Guntakal, Pamidi, Peddavadugur
+    </string>
+    <string name="UrvakondaRegion">Urvakonda, Vidapanakal, Vajrakarur
+    </string>
+    <string name="RayadurgamRegion">Rayadurgam, D.Hirehal, Gummagatta
+    </string>
+    <string name="KanekalluRegion">Kanekallu, Bommanahal
+    </string>
+    <string name="KalyanadurgamRegion">Kalyanadurgam, Belugappa
+    </string>
+    <string name="KambadurRegion">Kambadur, Kundurpi, Settur, Brahmasamudram
+    </string>
+    <string name="PenukondaRegion">Penukonda, Roddam, Somanandipalle
+    </string>
+    <string name="PuttaparthiRegion">Puttaparthi, Bukkapatnam, Kothacheruvu
+    </string>
+    <string name="MadakasiraRegion">Madakasira, Rolla, Agali, Gudibanda, Amarapuram
+    </string>
+    <string name="HindupuramRegion">Hindupuram, Parigi, Gorantla, Lepakshi, Chilamathur
+    </string>
+    <string name="KadiriRegion">Kadiri, Nallacheruvu, Tanakal, Gandlapenta, Talapula, Nambulipulikunta
+    </string>
+    <string name="NallamadaRegion">Nallamada, Obula devara Cheruvu, Amadagur, Mudigubba
+    </string>
+    <string name="DharmavaramRegion">Dharmavaram, Bathalapalle, Tadimarri
+    </string>
+    <string name="ChennekothapalleRegion">Chennekothapalle, Kanaganapalle, Ramagiri
+    </string>
+    <string name="TadipatriRegion">Tadipatri, Yadiki, Yallanuru, Putlur, Peddapappur
+    </string>
+
+    //Chittoor District
+
+    //Right Chittoor region
+    <string name="Bangarupalem">Bangarupalem</string>
+    <string name="Chittoor">Chittoor</string>
+    <string name="Kuppam">Kuppam</string>
+    <string name="Nimmanapalle">Nimmanapalle</string>
+    <string name="Punganur">Punganur</string>
+    <string name="Thamballapalle">Thamballapalle</string>
+    <string name="Vadalampeta">Vadalampeta</string>
+
+    //Left Chittoor region
+    <string name="Chinagottigallu">Chinagottigallu</string>
+    <string name="Karvetinagar">Karvetinagar</string>
+    <string name="Nagari">Nagari</string>>
+    <string name="Palamaner">Palamaner</string>
+    <string name="Satyavedu">Satyavedu</string>
+    <string name="Thottambedu">Thottambedu</string>
+    <string name="Valmikipuram">Valmikipuram</string>
+
+
+    <string name="ChinagottigalluRegion">Chinagottigallu, Pileru, Kambhamvaripalle, Rompicherla, Yerravaripalem
+            </string>
+    <string name="KarvetinagarRegion">Karvetinagar, Sriranga Rajapuram, Pala Samudram
+            </string>
+    <string name="NagariRegion">Nagari, Nindra, Vijayapuram
+            </string>
+    <string name="PalamanerRegion">Palamaner, Venkatagirikota, Baireddipalle, Gangavaram, Ramakuppam
+            </string>
+    <string name="SatyaveduRegion">Satyavedu, Nagalapuram, Pichatur, Varadaiahpalem
+            </string>
+    <string name="ThottambeduRegion">Thottambedu, Buchinaidu kandriga, KVB Puram
+            </string>
+    <string name="ValmikipuramRegion">Valmikipuram, Kalakada, Kalikiri
+            </string>
+
+    <string name="BangarupalemRegion">Bangarupalem, Thavanampalle, Irala
+            </string>
+    <string name="ChittoorRegion">Chittoor, Yadamarri, Gudipala, Gangadhara Nellore, Penumuru, Puthalapattu
+            </string>
+    <string name="KuppamRegion">Kuppam, Santhipuram, Gudupalle
+            </string>
+    <string name="NimmanapalleRegion">Nimmanapalle, B.Kothakota, Kurabalakota
+            </string>
+    <string name="PunganurRegion">Punganur, Peddapanjani, Ramasamudhram, Somala, Soddam, Chowdepalle
+            </string>
+    <string name="ThamballapalleRegion">Thamballapalle, Pedda thippa Samudram, Mulakalacheruvu, Peddamandyam
+            </string>
+    <string name="VadalampetaRegion">Vadalampeta, Ramachandrapuram, Narayanavanam, Veduru Kuppam
+            </string>
+
+
+    //East Godavari District
+
+
+    //Right East Godavari Region
+    <string name="Amalapuram">Amalapuram</string>
+    <string name="Korukonda">Korukonda</string>
+    <string name="Mandapeta">Mandapeta</string>
+    <string name="PGannavaram">P. Gannavaram</string>
+    <string name="Pithapuram">Pithapuram</string>
+    <string name="Rajahmundry">Rajahmundry</string>
+    <string name="Rampachodavaram">Rampachodavaram</string>
+    <string name="Rayavaram">Rayavaram</string>
+    <string name="Tallarevu">Tallarevu</string>
+    <string name="Yellavaram">Yellavaram</string>
+
+    //Left East Godavari Region
+    <string name="Kakinada">Kakinada</string>
+    <string name="Kothapeta">Kothapeta</string>
+    <string name="Mummidivaram">Mummidivaram</string>
+    <string name="Peddapuram">Peddapuram</string>
+    <string name="PrathipaduEastGodavari">Prathipadu, East Godavari District</string>
+    <string name="Ramachandrapuram">Ramachandrapuram</string>
+    <string name="Rangampeta">Rangampeta</string>
+    <string name="Razole">Razole</string>
+    <string name="Tuni">Tuni</string>
+
+    <string name="AmalapuramRegion">Amalapuram, Ambajipeta, Ainavilli, Uppalaguptam, Allavaram
+        </string>
+    <string name="KorukondaRegion">Korukonda, Seethanagaram, Gokavaram
+        </string>
+    <string name="MandapetaRegion">Mandapeta, Alamur, Kapileswarapuram
+        </string>
+    <string name="PGannavaramRegion">P. Gannavaram, Mamidikuduru
+        </string>
+    <string name="PithapuramRegion">Pithapuram, Gollaprolu, Kothapalle
+        </string>
+    <string name="RajahmundryRegion">Rajahmundry Urban, Rajahmundry Rural, Rajanagaram, Kadiam
+        </string>
+    <string name="RampachodavaramRegion">Rampachodavaram, Maredumilli, Devipatnam
+        </string>
+    <string name="RayavaramRegion">Rayavaram, Anaparthy, Biccavolu
+        </string>
+    <string name="TallarevuRegion">Tallarevu, Karapa, Kajuluru
+        </string>
+    <string name="YellavaramRegion">Yellavaram, Addateegala, Y.Ramavaram, Rajavommangi, Gangavaram
+        </string>
+
+    <string name="KakinadaRegion">Kakinada Urban, Kakinada Rural, Samarlakota, Pedapudi
+        </string>
+    <string name="KothapetaRegion">Kothapeta, Atreyapuram, Ravulapalem
+        </string>
+    <string name="MummidivaramRegion">Mummidivaram, I.Polavaram, Katrenikona
+        </string>
+    <string name="PeddapuramRegion">Peddapuram, Kirlampudi
+        </string>
+    <string name="PrathipaduRegion">Prathipadu, Kotananduru, Shankavaram, Prathipadu, Yeleswaram
+        </string>
+    <string name="RamachandrapuramRegion">Ramachandrapuram, Pamarru
+        </string>
+    <string name="RangampetaRegion">Rangampeta, Jaggampeta, Gandepalle
+        </string>
+    <string name="RazoleRegion">Razole, Sakhinetipalli, Malikipuram
+        </string>
+    <string name="TuniRegion">Tuni, Thondangi</string>
+
+
+    //Guntur District
+
+    //Guntur District
+
+    //Right Guntur Region
+    <string name="Amruthalur">Amruthalur</string>
+    <string name="Chilakaluripeta">Chilakaluripeta</string>
+    <string name="Guntur">Guntur</string>
+    <string name="Macherla">Macherla</string>
+    <string name="Narsaraopeta">Narsaraopeta</string>
+    <string name="Palnadu">Palnadu</string>
+    <string name="Ponnur">Ponnur</string>
+    <string name="Rajupalem">Rajupalem</string>
+    <string name="Sattenapalle">Sattenapalle</string>
+    <string name="Talluru">Talluru</string>
+    <string name="Vinukonda">Vinukonda</string>
+
+    //Left Guntur Region
+    <string name="Bapatla">Bapatla</string>
+    <string name="Emani">Emani</string>
+    <string name="Ipur">Ipur</string>
+    <string name="Mangalagiri">Mangalagiri</string>
+    <string name="Pallapatla">Pallapatla</string>
+    <string name="Piduguralla">Piduguralla</string>
+    <string name="PrathipaduGuntur">Prathipadu, Guntur District</string>
+    <string name="Repalle">Repalle</string>
+    <string name="Tadikonda">Tadikonda</string>
+    <string name="Tenali">Tenali</string>
+
+
+    <string name="AmruthalurRegion">Amruthalur, Kolluru, Vemuru [part]
+    </string>
+    <string name="ChilakaluripetaRegion">Chilakaluripeta, Edlapadu, Nadendla, Pedanandipadu [part]
+    </string>
+    <string name="GunturRegion">Guntur, Pedakakani, Chebrolu [part]
+    </string>
+    <string name="MacherlaRegion">Macherla, Durgi, Veldurthy, Rentachintala [part]
+    </string>
+    <string name="NarsaraopetaRegion">Narsaraopeta, Nakirekallu, Rompicherla
+    </string>
+    <string name="PalnaduRegion">Gurajala, Karempudi, Rentachintala [part]
+    </string>
+    <string name="PonnurRegion">Ponnur, Kakumanu
+    </string>
+    <string name="RajupalemRegion">Rajupalem, Bellamkonda, Muppala, Krosuru [part]
+    </string>
+    <string name="SattenapalleRegion">Sattenapalle, Phirangipuram, Medikonduru
+    </string>
+    <string name="TalluruRegion">Atchampet, Pedakurapadu, Amaravathi [part], Krosuru [part]
+    </string>
+    <string name="VinukondaRegion">Vinukonda, Nuzendla, Savalyapuram [part]
+    </string>
+
+    <string name="BapatlaRegion">Bapatla, Karlapalem, Pittalavanipalem
+    </string>
+    <string name="EmaniRegion">Duggirala, Kollipara
+    </string>
+    <string name="IpurRegion">Ipur, Bollapalle, Savalyapuram [part]
+    </string>
+    <string name="MangalagiriRegion">Mangalagiri, Tadepalli
+    </string>
+    <string name="PallapatlaRegion">Cherukupalli, Nagaram, Nizampatnam
+    </string>
+    <string name="PidugurallaRegion">Piduguralla, Dachepalle, Machavaram
+    </string>
+    <string name="PrathipaduGunturRegion">Prathipadu, Guntur District, Vatticherukuru, Pedanandipadu [part]
+    </string>
+    <string name="RepalleRegion">Repalle, Bhattiprolu
+    </string>
+    <string name="TadikondaRegion">Tadikonda, Thullur, Amaravathi [part]
+    </string>
+    <string name="TenaliRegion">Tenali, Tsundur, Vemuru [part], Chebrolu [part]
+    </string>
+
+
+
+</resources>

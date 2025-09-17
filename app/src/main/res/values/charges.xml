@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="rs">\u20B9</string>
+    <string name="quizPerMB">0.5 \u20B9 / MB</string>
+    <string name="feedPerMB">0.2 \u20B9 / MB</string>
+    <string name="feedPerSec">0.02 \u20B9 / sec</string>
+    <string name="correctAnswerasd">1.5 \u20B9</string>
+    <string name="recommendedVideoQuality">Recommended 480p Quality</string>
+</resources>

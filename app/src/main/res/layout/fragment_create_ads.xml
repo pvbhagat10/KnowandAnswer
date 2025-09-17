@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/activityLayout"
+    tools:context=".activititesAndFragments.fragments.createContent.CreateAdsFragment"
+    tools:ignore="ExtraText">
+
+    //appbar
+
+    <FrameLayout style="@style/appbarFrameLayout">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/appbarHeight" />
+
+        <TextView
+            style="@style/appbarTextView"
+            android:text="@string/feed" />
+
+    </FrameLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout style="@style/linearLayoutVertical12dpMargin">
+
+            <LinearLayout
+                style="@style/linearLayoutHorizontal"
+                android:gravity="center_horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="@string/selectFeedType" />
+
+                <Spinner
+                    android:id="@+id/feedSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/feed_type_warning"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:visibility="visible">
+
+                <ImageView style="@style/warningImageView" />
+
+                <TextView
+                    style="@style/warningTextView"
+                    android:text="@string/feedType_warning" />
+
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/feedImageSelect"
+                style="@style/descriptionImageView" />
+
+            <VideoView
+                android:id="@+id/feedVideoSelect"
+                android:layout_width="match_parent"
+                android:layout_height="400dp"
+                android:visibility="gone" />
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/feedTitleTextInputLayout"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="8dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/feedTitleET"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:elevation="20dp"
+                    android:hint="@string/Title_feed"
+                    android:inputType="textPersonName" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/feedTextInputLayout"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="8dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/feedNameET"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:elevation="20dp"
+                    android:hint="@string/name_company"
+                    android:inputType="textPersonName" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <LinearLayout
+                android:id="@+id/feedProductTypesLayout"
+                style="@style/linearLayoutVertical"
+                android:visibility="gone">
+
+
+                <TextView
+                    style="@style/headingTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/product_types" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/feedProductTypesCheckboxRecyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <Button
+                    android:id="@+id/feedProductTypesShowBtn"
+                    style="@style/ButtonTransparent"
+                    android:text="@string/addProductTypes"
+                    android:visibility="visible" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/feedProductTypesWarning"
+                style="@style/linearLayoutHorizontal"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:visibility="gone">
+
+                <ImageView style="@style/warningImageView" />
+
+                <TextView
+                    style="@style/warningTextView"
+                    android:text="@string/productTypes_warning" />
+
+            </LinearLayout>
+
+            //Targeted Audience
+
+            <TextView
+                style="@style/headingTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/targetedAudience" />
+
+
+            //Targeted Age
+
+            <TextView
+                style="@style/headingTextView"
+                android:text="@string/targeted_age" />
+
+            <LinearLayout style="@style/linearLayoutHorizontal">
+
+                //Targeted Min Age
+
+                <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                    <TextView
+                        style="@style/subHeadingTextView"
+                        android:text="@string/min" />
+
+                    <Spinner
+                        android:id="@+id/feedTarget_min_age"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+
+                //Targeted Max Age
+
+                <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                    <TextView
+                        style="@style/subHeadingTextView"
+                        android:text="@string/max" />
+
+                    <Spinner
+                        android:id="@+id/feedTarget_max_age"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/feed_age_warning"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:visibility="visible">
+
+                <ImageView style="@style/warningImageView" />
+
+                <TextView
+                    style="@style/warningTextView"
+                    android:text="@string/age_warning" />
+
+            </LinearLayout>
+
+
+            <LinearLayout style="@style/linearLayoutHorizontal">
+
+                <TextView
+                    style="@style/subHeadingTextView"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="3"
+                    android:text="@string/show_select_regions" />
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/feedShowSelectRegionsSwitch"
+                    style="@style/switchLayout"
+                    android:layout_width="0dp"
+                    android:layout_weight="1" />
+
+            </LinearLayout>
+
+            //Targeted Area tv
+
+            <LinearLayout
+                android:id="@+id/feedTargetRegions"
+                style="@style/linearLayoutVertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/subHeadingTextView"
+                    android:text="@string/regionType" />
+
+                <Spinner
+                    android:id="@+id/feedRegionTypeSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <LinearLayout
+                    android:id="@+id/feedRegionType_warning"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:visibility="visible">
+
+                    <ImageView style="@style/warningImageView" />
+
+                    <TextView
+                        style="@style/warningTextView"
+                        android:text="@string/regionType_warning" />
+
+                </LinearLayout>
+
+                //Targeted Area selector
+
+                <LinearLayout
+                    android:id="@+id/feedSelectStateAndDistricts"
+                    style="@style/linearLayoutHorizontal"
+                    android:baselineAligned="false">
+
+                    //Targeted Area State
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <TextView
+                            style="@style/subHeadingTextView"
+                            android:layout_marginTop="@dimen/spinnerTextViewMarginTop"
+                            android:text="@string/state" />
+
+                        <Spinner
+                            android:id="@+id/states_spinner_feed_location"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content" />
+
+                    </LinearLayout>
+
+                    //Targeted Area District
+
+                    <LinearLayout
+                        android:id="@+id/feed_district_location_ll"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:visibility="visible">
+
+                        <TextView
+                            style="@style/subHeadingTextView"
+                            android:layout_marginTop="@dimen/spinnerTextViewMarginTop"
+                            android:text="@string/district" />
+
+                        <Spinner
+                            android:id="@+id/districts_spinner_feed_location"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                //State Warning
+
+                <LinearLayout
+                    android:id="@+id/feedStateWarning"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:visibility="gone">
+
+                    <ImageView style="@style/warningImageView" />
+
+                    <TextView
+                        style="@style/warningTextView"
+                        android:text="@string/state_warning" />
+
+                </LinearLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/feedRegionsCheckboxRecyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <LinearLayout style="@style/linearLayoutHorizontal">
+
+                    <LinearLayout style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/feedClearTextBtn"
+                            style="@style/ButtonTransparent"
+                            android:text="@string/clear" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/feedDoneSelectedRegionsBtnLayout"
+                        style="@style/linearLayoutVerticalDivider">
+
+                        <Button
+                            android:id="@+id/feedDoneSelectedRegionsBtn"
+                            style="@style/ButtonTransparent"
+                            android:text="@string/done" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/feedAddSelectedRegionsBtnLayout"
+                        style="@style/linearLayoutVerticalDivider"
+                        android:visibility="visible">
+
+                        <Button
+                            android:id="@+id/feedAddSelectedRegionsBtn"
+                            style="@style/ButtonTransparent"
+                            android:text="@string/addRegions" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/targetedAreaCardView"
+                    style="@style/linearLayoutVertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/headingTextView"
+                        android:text="@string/target_area" />
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="?colorPrimaryVariant"
+                        android:clipToPadding="true"
+                        app:cardCornerRadius="15dp">
+
+                        <TextView
+                            android:id="@+id/selectedRegionsPreview"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="@dimen/internalPadding"
+                            android:textSize="@dimen/headingTextSize" />
+
+                    </androidx.cardview.widget.CardView>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/feedFinalWarning"
+                style="@style/linearLayoutHorizontal"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:visibility="gone">
+
+                <ImageView
+                    style="@style/warningImageView"
+                    android:layout_gravity="center_vertical" />
+
+                <TextView
+                    android:id="@+id/finalWarningTextView"
+                    style="@style/warningTextView"
+                    android:text="@string/enterAllRequiredDetails"
+                    android:textSize="@dimen/headingTextSize" />
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/feedSaveButton"
+                style="@style/ButtonWithBackground"
+                android:layout_margin="@dimen/internalPadding"
+                android:text="@string/save" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="age_warning">Maximum age should be greater than Minimum age.</string>
+    <string name="name_warning">Please enter Name of the Company.</string>
+    <string name="image_warning">Please select image first.</string>
+    <string name="description_warning">Please enter Description of the startup.</string>
+    <string name="address_warning">Please enter address of the startup.</string>
+    <string name="state_warning">Please select State.</string>
+    <string name="regionType_warning">Please select Region Type.</string>
+    <string name="productTypes_warning">No. of product types should not be greater than 5.</string>
+    <string name="productTypesNotSelected_warning">Select Product Types</string>
+    <string name="checkCorrectAnswers">Re-Check answers. They may have changed.</string>
+    <string name="feedType_warning">Select Feed Type.</string>
+
+    <string name="nameWarning">Please enter Full Name.</string>
+    <string name="emailWarning">Please enter Valid E-mail id.</string>
+    <string name="passwordWarning">Please enter Valid Password.</string>
+    <string name="locationWarning">Please select your location.</string>
+    <string name="referralCodeWarning">Invalid Referral Code.</string>
+
+</resources>
